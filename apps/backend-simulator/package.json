@@ -1,0 +1,5 @@
+{
+  "name": "@power-education/backend-simulator",
+  "private": true,
+  "type": "module"
+}

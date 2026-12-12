@@ -1,0 +1,9 @@
+{
+  "name": "power-education-demo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

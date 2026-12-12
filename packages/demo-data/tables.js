@@ -1,0 +1,238 @@
+export const schoolRows = [
+  ["Complexe scolaire Lumière", "Coord. Ouest", "512 élèves", "96 %"],
+  ["Institut des Horizons", "Coord. Nord", "438 élèves", "89 %"],
+  ["Académie Mosaïque", "Coord. Ouest", "390 élèves", "91 %"],
+  ["École Nouvelle Génération", "Coord. Nord", "520 élèves", "94 %"],
+];
+export const globalPages = {
+  Agenda: [
+    ["Date", "Activité", "Heure", "Statut"],
+    ["10 déc.", "Cours de mathématiques", "9 h 00", "Aujourd’hui"],
+    ["11 déc.", "Devoir de mathématiques", "16 h 00", "À rendre"],
+    ["15 déc.", "Échéance des frais scolaires", "Fin de journée", "À venir"],
+    ["18 déc.", "Publication des résultats", "14 h 00", "Prévu"],
+  ],
+  Présences: [
+    ["Date", "Période", "Motif", "Statut"],
+    ["8 déc.", "Mathématiques", "À préciser", "À justifier"],
+    ["4 déc.", "Français", "Présent", "Présent"],
+    ["3 déc.", "Sciences", "Présent", "Présent"],
+    ["2 déc.", "Histoire", "Rendez-vous", "Justifiée"],
+  ],
+  Devoirs: [
+    ["Matière", "Travail", "Échéance", "Statut"],
+    ["Mathématiques", "Exercices sur les fractions", "11 déc.", "À rendre"],
+    ["Français", "Lecture et résumé", "14 déc.", "À rendre"],
+    ["Sciences", "Cycle de l’eau", "7 déc.", "Remis"],
+  ],
+  Résultats: [
+    ["Matière", "Période 1", "Moyenne classe", "Appréciation"],
+    ["Mathématiques", "15/20", "13/20", "Bon progrès"],
+    ["Français", "16/20", "14/20", "Très bien"],
+    ["Sciences", "17/20", "15/20", "Très bien"],
+    ["Histoire", "14/20", "13/20", "À consolider"],
+  ],
+  Finances: [
+    ["Référence", "Libellé", "Montant", "Statut"],
+    ["F-2026-042", "Frais de décembre", "35 000 FC", "À régler"],
+    ["F-2026-031", "Frais de novembre", "35 000 FC", "Payé"],
+    ["F-2026-018", "Inscription", "50 000 FC", "Payé"],
+  ],
+  "Dossier scolaire": [
+    ["Document", "Informations", "Période", "Statut"],
+    ["Dossier élève", "Identité fictive · 6e A", "2026–2027", "Complet"],
+    ["Bulletin", "Période 1", "2026–2027", "Publié"],
+    ["Attestation", "Certificat de scolarité", "2026–2027", "Disponible"],
+  ],
+  Messages: [
+    ["Expéditeur", "Sujet", "Date", "Statut"],
+    ["Enseignant de français", "Suivi de la progression", "10 déc.", "Nouveau"],
+    ["Administration", "Réunion de parents", "9 déc.", "Lu"],
+    ["Coordination", "Calendrier scolaire", "5 déc.", "Lu"],
+  ],
+  "Mes cours": [
+    ["Matière", "Thème", "Enseignant", "Statut"],
+    ["Mathématiques", "Fractions", "M. K. (fictif)", "Disponible"],
+    ["Français", "Lecture et compréhension", "Mme M. (fictif)", "Disponible"],
+    ["Sciences", "Cycle de l’eau", "Mme N. (fictif)", "Disponible"],
+  ],
+  "Mes classes": [
+    ["Classe", "Matière", "Effectif", "Statut"],
+    ["6e A", "Mathématiques", "32", "Active"],
+    ["6e B", "Mathématiques", "29", "Active"],
+    ["5e A", "Mathématiques", "31", "Active"],
+  ],
+  Appel: [
+    ["Élève fictif", "Classe", "Heure", "Statut"],
+    ["Élève A", "6e A", "08:00", "Présent"],
+    ["Élève B", "6e A", "08:00", "Présent"],
+    ["Élève C", "6e A", "08:00", "Absent"],
+    ["Élève D", "6e A", "08:00", "Présent"],
+  ],
+  "Cours et devoirs": [
+    ["Classe", "Travail", "Remises", "Statut"],
+    ["6e A", "Fractions", "26/32", "À corriger"],
+    ["6e B", "Calcul mental", "29/29", "Corrigé"],
+    ["5e A", "Géométrie", "20/31", "En cours"],
+  ],
+  Notes: [
+    ["Élève fictif", "Évaluation", "Note", "Statut"],
+    ["Élève A", "Fractions", "15/20", "Saisie"],
+    ["Élève B", "Fractions", "18/20", "Saisie"],
+    ["Élève C", "Fractions", "—", "À saisir"],
+  ],
+  "Élèves et inscriptions": [
+    ["Dossier", "Classe demandée", "Date", "Statut"],
+    ["Candidat 001", "6e A", "10 déc.", "À examiner"],
+    ["Candidat 002", "5e A", "9 déc.", "À examiner"],
+    ["Candidat 003", "4e B", "8 déc.", "Validé"],
+  ],
+  Classes: [
+    ["Classe", "Responsable", "Effectif", "Statut"],
+    ["6e A", "Enseignant A", "32", "Active"],
+    ["6e B", "Enseignant B", "29", "Active"],
+    ["5e A", "Enseignant C", "31", "Active"],
+  ],
+  Personnel: [
+    ["Fonction", "Service", "Affectation", "Statut"],
+    ["Enseignant A", "Pédagogie", "6e A", "Actif"],
+    ["Secrétaire A", "Administration", "Bureau", "Actif"],
+    ["Comptable A", "Finance", "Caisse", "Actif"],
+  ],
+  Pédagogie: [
+    ["Classe", "Période", "Bulletins", "Statut"],
+    ["6e A", "Période 1", "18", "À valider"],
+    ["6e B", "Période 1", "29", "Publié"],
+    ["5e A", "Période 1", "31", "Brouillon"],
+  ],
+  Rapports: [
+    ["Rapport", "Période", "Périmètre", "Statut"],
+    ["Effectifs scolaires", "Décembre", "Établissement", "Disponible"],
+    ["Encaissements", "Novembre", "Établissement", "Disponible"],
+    ["Présences", "Décembre", "Classes", "Disponible"],
+  ],
+  Établissements: [
+    ["Établissement", "Rattachement", "Effectif", "Statut"],
+    ["Complexe scolaire Lumière", "Coordination Ouest", "512", "Actif"],
+    ["Institut des Horizons", "Coordination Ouest", "438", "Actif"],
+    ["Académie Mosaïque", "Coordination Ouest", "390", "Actif"],
+  ],
+  "Mes établissements": [
+    ["Établissement", "Coordination", "Effectif", "Présences"],
+    ...schoolRows.map((x) => [x[0], x[1], x[2], x[3]]),
+  ],
+  Responsables: [
+    ["Fonction", "Établissement", "Mandat", "Statut"],
+    ["Directeur A", "École Lumière", "Direction", "Actif"],
+    ["Comptable A", "École Lumière", "Finances", "Actif"],
+    ["Directrice B", "Institut des Horizons", "Direction", "Actif"],
+  ],
+  Indicateurs: [
+    ["Établissement", "Effectif", "Présences", "Résultats"],
+    ["École Lumière", "512", "96 %", "79 %"],
+    ["Institut des Horizons", "438", "89 %", "73 %"],
+    ["Académie Mosaïque", "390", "91 %", "76 %"],
+  ],
+  Performances: [
+    ["Établissement", "Effectif", "Présences", "Résultats"],
+    ["École Lumière", "512", "96 %", "79 %"],
+    ["Institut des Horizons", "438", "89 %", "73 %"],
+    ["Académie Mosaïque", "390", "91 %", "76 %"],
+  ],
+  Reversements: [
+    ["Établissement", "Période", "Montant", "Statut"],
+    ["École Lumière", "Décembre", "450 000 FC", "À rapprocher"],
+    ["Institut des Horizons", "Décembre", "320 000 FC", "À recevoir"],
+    ["Académie Mosaïque", "Novembre", "280 000 FC", "Confirmé"],
+  ],
+  "Finances consolidées": [
+    ["Établissement", "Recettes", "Dépenses", "Solde"],
+    ["École Lumière", "8,4 M FC", "5,1 M FC", "3,3 M FC"],
+    ["Institut des Horizons", "6,2 M FC", "3,8 M FC", "2,4 M FC"],
+    ["Académie Mosaïque", "4,5 M FC", "2,9 M FC", "1,6 M FC"],
+  ],
+  "Budgets et investissements": [
+    ["Dossier", "Établissement", "Montant", "Statut"],
+    ["Budget décembre", "École Lumière", "2 500 000 FC", "À examiner"],
+    [
+      "Équipement pédagogique",
+      "Institut des Horizons",
+      "800 000 FC",
+      "À examiner",
+    ],
+    ["Maintenance", "Académie Mosaïque", "300 000 FC", "Validé"],
+  ],
+  Mandats: [
+    ["Établissement", "Relation", "Période", "Statut"],
+    ["École Lumière", "Propriété", "2026–2027", "Actif"],
+    ["Institut des Horizons", "Propriété", "2026–2027", "Actif"],
+    ["Coordination Ouest", "Supervision distincte", "2026–2027", "Actif"],
+  ],
+  "Frais et factures": [
+    ["Facture", "Frais", "Montant", "Statut"],
+    ["F-2026-042", "Décembre", "35 000 FC", "À régler"],
+    ["F-2026-031", "Novembre", "35 000 FC", "Payé"],
+    ["F-2026-018", "Inscription", "50 000 FC", "Payé"],
+  ],
+  Paiements: [
+    ["Référence", "Canal", "Montant", "Statut"],
+    ["P-0001", "Caisse", "35 000 FC", "Confirmé"],
+    ["P-0002", "Mobile Money (simulé)", "50 000 FC", "Confirmé"],
+    ["F-2026-042", "En attente", "35 000 FC", "À régler"],
+  ],
+  Reçus: [
+    ["Reçu", "Facture", "Montant", "Statut"],
+    ["R-0001", "F-2026-031", "35 000 FC", "Disponible"],
+    ["R-0002", "F-2026-018", "50 000 FC", "Disponible"],
+  ],
+  Rapprochements: [
+    ["Transaction", "Source", "Montant", "Statut"],
+    ["P-0001", "Caisse", "35 000 FC", "Rapproché"],
+    ["P-0002", "Mobile Money", "50 000 FC", "À vérifier"],
+    ["P-0003", "Caisse", "15 000 FC", "À vérifier"],
+  ],
+  Organisations: [
+    ["Organisation", "Type", "Écoles", "Statut"],
+    ["Écoles chrétiennes", "Confessionnel", "12", "Démo"],
+    ["Réseau catholique", "Diocésain", "10", "Démo"],
+    ["Écoles publiques", "Public", "8", "Démo"],
+    ["Groupe indépendant", "Privé", "6", "Démo"],
+  ],
+  "Utilisateurs et rôles": [
+    ["Rôle", "Périmètre", "Permissions", "Statut"],
+    ["Administrateur tenant", "Organisation", "Configuration", "Actif"],
+    ["Coordination", "Mandat", "Supervision", "Actif"],
+    ["Direction", "Établissement", "Gestion", "Actif"],
+    ["Propriétaire", "Portefeuille", "Indicateurs", "Actif"],
+  ],
+  Modules: [
+    ["Module", "Catégorie", "Activation", "Statut"],
+    ["Administration", "Socle métier", "Par tenant", "Activé"],
+    ["Pédagogie", "Socle métier", "Par tenant", "Activé"],
+    ["Finances", "Option métier", "Par tenant", "Activé"],
+    ["IA assistée", "Extension", "Sur accord", "Non activé"],
+  ],
+  "Sécurité et audit": [
+    ["Événement", "Périmètre", "Heure", "Statut"],
+    ["Connexion", "Tenant démo", "09:15", "Valide"],
+    ["Rôle modifié", "Tenant démo", "09:12", "Journalisé"],
+    ["Export rapport", "École démo", "08:45", "Journalisé"],
+  ],
+  Exploitation: [
+    ["Service", "Disponibilité", "Dernière vérification", "Statut"],
+    ["Portails", "Simulée", "Aujourd’hui", "Opérationnel"],
+    ["Base de données", "Simulée", "Aujourd’hui", "Opérationnel"],
+    ["Sauvegarde", "Simulée", "Aujourd’hui", "Planifiée"],
+  ],
+  Abonnements: [
+    ["Organisation", "Offre", "Période", "Statut"],
+    ["Écoles chrétiennes", "Pilote potentiel", "À convenir", "Non engagé"],
+    ["Réseau catholique", "Démo", "À convenir", "Non engagé"],
+    ["Groupe indépendant", "Démo", "À convenir", "Non engagé"],
+  ],
+};
+globalPages["Mes devoirs"] = globalPages["Devoirs"];
+globalPages["Mes résultats"] = globalPages["Résultats"];
+globalPages["Emploi du temps"] = globalPages["Agenda"];
+globalPages["Communications"] = globalPages["Messages"];
+globalPages["Directives"] = globalPages["Messages"];

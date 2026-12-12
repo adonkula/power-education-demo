@@ -1,0 +1,183 @@
+@media (max-width: 1150px) {
+  .shell {
+    grid-template-columns: 220px 1fr;
+  }
+  .main-content {
+    padding: 24px 21px;
+  }
+  .metric {
+    flex-direction: column;
+    gap: 7px;
+    min-height: 138px;
+  }
+  .metrics {
+    gap: 10px;
+  }
+  .topbar {
+    padding: 13px 21px;
+  }
+  .profile-info span {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 260px;
+    height: 100vh;
+    box-shadow: 0 0 0 100vw #11324670;
+  }
+  .sidebar.open {
+    display: flex;
+  }
+  .mobile-menu {
+    display: grid;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    padding: 12px 16px;
+  }
+  .main-content {
+    padding: 19px 16px 80px;
+  }
+  .demo-top {
+    padding: 0 15px;
+    font-size: 0.72rem;
+  }
+  .demo-top .badge {
+    display: none;
+  }
+  .topbar .bread {
+    display: none;
+  }
+  .topcontrols {
+    gap: 8px;
+    margin-left: auto;
+  }
+  .role-select {
+    min-width: 130px;
+    max-width: 165px;
+    padding: 10px 30px 10px 10px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+  .hero-visual {
+    justify-content: flex-start;
+  }
+  .hero-mini {
+    max-width: 100%;
+    width: 100%;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 13px 0 18px;
+  }
+  .metric {
+    flex-direction: row;
+    min-height: 108px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .welcome-controls {
+    width: 100%;
+  }
+  .welcome-controls select {
+    max-width: 100%;
+  }
+  .mobile-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-top: 1px solid var(--line);
+    z-index: 4;
+    justify-content: space-around;
+    padding: 7px 5px;
+  }
+  .mobile-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 3px;
+    flex: 1;
+    color: #637989;
+    font-size: 0.67rem;
+    font-weight: 650;
+  }
+  .mobile-nav button.active {
+    color: var(--teal);
+    font-weight: 850;
+  }
+  .action-row {
+    gap: 9px;
+  }
+  .action-row .badge {
+    font-size: 0.65rem;
+  }
+  .school-bar {
+    width: 70px;
+  }
+  .brand-in-mobile {
+    display: block;
+  }
+  .hero h2 {
+    font-size: 1.65rem;
+  }
+}
+@media (max-width: 400px) {
+  .metric {
+    gap: 6px;
+    padding: 12px 9px;
+    min-height: 108px;
+  }
+  .metric-icon {
+    width: 31px;
+    height: 31px;
+  }
+  .metric strong {
+    font-size: 1.33rem;
+  }
+  .metric-label {
+    font-size: 0.73rem;
+  }
+  .notification-dot {
+    display: none;
+  }
+  .avatar {
+    display: none;
+  }
+  .role-select {
+    max-width: 155px;
+  }
+  .row-detail {
+    font-size: 0.75rem;
+  }
+  .hero {
+    padding: 19px;
+  }
+  .notice {
+    font-size: 0.75rem;
+  }
+  .welcome h1 {
+    font-size: 1.65rem;
+  }
+}
